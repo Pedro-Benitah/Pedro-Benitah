@@ -12,12 +12,14 @@ Use o LinkedIn já presente no README como link social. Remova a descrição pes
 
 ## Repositórios fixados
 
-Ordem sugerida para quatro posições:
+Ordem sugerida para as seis posições (revisada em 7 de dezembro de 2026):
 
-1. `AWS-CloudFormation` — integração e processamento assíncrono.
-2. `Analise_de_dados` — exploração de dados com aplicação navegável localmente.
-3. `iot-cloud-dashboard` — comunicação entre serviços e leituras em tempo real.
-4. `PortugolDemo` — fundamentos de linguagens e C#.
+1. `glb-qa-studio` — automação de QA com CI e testes de integração.
+2. `polytoon` — biblioteca com demonstração no navegador e contrato de testes.
+3. `AWS-CloudFormation` — integração e processamento assíncrono.
+4. `Analise_de_dados` — exploração de dados com aplicação navegável localmente.
+5. `iot-cloud-dashboard` — comunicação entre serviços e leituras em tempo real.
+6. `PortugolDemo` — fundamentos de linguagens e C#.
 
 Selecione-os em **Customize your pins**. Antes de destacar o projeto de dados em uma divulgação ampla, confirme a origem e a licença do CSV. `Analise_Relatorio_DataSet` contém apenas um notebook vazio na revisão e não é um destaque útil. `Proc_Img` usa branches de aula; a branch padrão apresenta apenas a organização do material.
 
@@ -25,6 +27,8 @@ Selecione-os em **Customize your pins**. Antes de destacar o projeto de dados em
 
 | Repositório | Descrição proposta | Tópicos propostos |
 | --- | --- | --- |
+| `glb-qa-studio` | Command-line QA for 3D models: audit GLB geometry in headless Blender, render Cycles studio shots, catch broken renders, and get a contact sheet plus a Markdown report, locally or in CI. | `gltf`, `glb`, `blender`, `qa`, `visual-testing`, `mesh-validation`, `cli`, `github-actions`, `automation` (aplicados) |
+| `polytoon` | Procedural low-poly toon models for three.js: people, spaceships, islands and retro-futuristic props, with inverted-hull outlines that survive GLB export to Blender, Godot and Unity. | `threejs`, `low-poly`, `procedural-generation`, `toon-shading`, `gltf`, `webgl`, `javascript` (aplicados) |
 | `Pedro-Benitah` | Portfólio de Pedro Benitah: back-end, integrações e evolução em engenharia de dados. | `profile-readme`, `portfolio`, `backend`, `python`, `csharp` |
 | `AWS-CloudFormation` | Projeto acadêmico de processamento assíncrono de imagens com Python, gRPC, RabbitMQ e S3; infraestrutura descrita em CloudFormation. | `python`, `grpc`, `rabbitmq`, `aws`, `cloudformation`, `distributed-systems`, `image-processing` |
 | `iot-cloud-dashboard` | Protótipo acadêmico de monitoramento IoT com UDP, gRPC, RabbitMQ, Flask e SSE. | `python`, `iot`, `flask`, `grpc`, `rabbitmq`, `server-sent-events` |
@@ -32,7 +36,7 @@ Selecione-os em **Customize your pins**. Antes de destacar o projeto de dados em
 | `PortugolDemo` | Analisador léxico e parser preditivo LL(1) de Portugol em C#/.NET 8, com CLI e exportação de tokens. | `csharp`, `dotnet`, `compiler`, `parser`, `ll1`, `portugol` |
 | `Criptografia-Python` | Exercício educacional de criptografia RSA em Python. | `python`, `rsa`, `cryptography`, `learning` |
 
-Não marque o dashboard como ETL, machine learning ou engenharia de dados implementada. Não adicione um endereço de demonstração até existir um ambiente real, revisado e acessível.
+Não marque o dashboard como ETL, machine learning ou engenharia de dados implementada. Não adicione um endereço de demonstração até existir um ambiente real, revisado e acessível; a demo do `polytoon` no GitHub Pages atende a esse critério e é testada no CI.
 
 ## Próxima evidência de engenharia de dados
 
